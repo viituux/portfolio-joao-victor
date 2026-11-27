@@ -1181,6 +1181,10 @@
   }
 }
 
+.nav-links-mobile {
+  display: none;
+}
+
 // ===== CONTACT =====
 .contact-panel {
   position: relative;
@@ -1251,20 +1255,21 @@
 
 // ===== FOOTER =====
 .footer {
-  padding: 26px 0 40px;
+  padding: 34px 0 46px;
 
   .footer-inner {
     display: flex;
     align-items: center;
     gap: 20px;
     flex-wrap: wrap;
-    font-size: 12px;
-    color: #8b98ab;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #64748b;
   }
 
   .footer-name {
-    font-weight: 500;
-    color: #64748b;
+    font-weight: 600;
+    color: var(--ink);
   }
 
   .footer-note {
@@ -1273,10 +1278,11 @@
 
   .footer-links {
     display: flex;
-    gap: 18px;
+    gap: 20px;
 
     a {
-      color: #64748b;
+      color: #475569;
+      font-weight: 500;
       transition: color var(--transition);
 
       &:hover {
@@ -1304,6 +1310,16 @@
 @media (max-width: 900px) {
   .nav-links {
     display: none;
+  }
+
+  .nav-links-mobile {
+    display: flex;
+    gap: 0;
+
+    a {
+      padding: 7px 9px;
+      font-size: 12.5px;
+    }
   }
 
   .hero {
@@ -1414,8 +1430,20 @@
   }
 
   .contact-panel {
-    padding: 36px 26px;
+    padding: 36px 24px;
     border-radius: 24px;
+
+    .contact-title {
+      font-size: 38px;
+    }
+
+    .contact-desc {
+      font-size: 15px;
+    }
+
+    .contact-foot {
+      font-size: 13px;
+    }
 
     .contact-actions .btn-glass,
     .contact-actions .btn-gradient {
@@ -1460,6 +1488,21 @@
 @media (max-width: 400px) {
   .nav-logo .logo-text {
     display: none;
+  }
+
+  .nav-pill {
+    gap: 1px;
+    padding: 6px;
+  }
+
+  .nav-links-mobile a {
+    padding: 6px 7px;
+    font-size: 12px;
+  }
+
+  .nav-cta {
+    padding: 8px 12px;
+    font-size: 12.5px;
   }
 
   .hero-name {
