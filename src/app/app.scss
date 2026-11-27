@@ -1308,7 +1308,7 @@
 }
 
 @media (max-width: 900px) {
-  .nav-links {
+  .nav-pill > .nav-links:not(.nav-links-mobile) {
     display: none;
   }
 
