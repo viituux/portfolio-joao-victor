@@ -1,59 +1,49 @@
-# PortfolioJoaoVictor
+# Portfólio — João Victor Marques
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+Portfólio profissional de **João Victor Marques de Lima da Luz**, desenvolvedor Full Stack em Manaus, AM.
 
-## Development server
+- **Site:** https://joao-victor-marques-full-stack-developer-prv548ur7x.openbot.site
+- **Stack:** Angular 22, TypeScript, SCSS, HTML5
+- **Deploy:** OpenBot Site Hosting e Render (build estático)
 
-To start a local development server, run:
+## Seções
 
-```bash
-ng serve
-```
+- Hero com apresentação e links principais
+- Sobre e trajetória
+- Experiência na D.D. Incorporações
+- Projetos: OCTOR, OctorGit, IRIS, Global Forum of Local Communities, LogistPro e outros
+- Stack técnica
+- Contato
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Desenvolvimento
 
 ```bash
-ng generate --help
+npm install
+npm start
 ```
 
-## Building
+Abre em `http://localhost:4200/`.
 
-To build the project run:
+## Build de produção
 
 ```bash
-ng build
+npm run build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+A saída fica em `dist/portfolio-joao-victor/browser`.
 
-## Running unit tests
+## Deploy no Render
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+- **Build Command:** `npm install && npm run build`
+- **Publish Directory:** `dist/portfolio-joao-victor/browser`
 
-```bash
-ng test
-```
+## Contato
 
-## Running end-to-end tests
+- E-mail: joaomarques210103@gmail.com
+- LinkedIn: https://www.linkedin.com/in/joão-victor-marques-/
+- GitHub: https://github.com/viituux
+- OCTOR: https://octor.app.br
 
-For end-to-end (e2e) testing, run:
+---
 
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Desenhado e desenvolvido por João Victor Marques.
